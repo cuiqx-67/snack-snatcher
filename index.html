@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f8c45d" />
+    <meta name="description" content="A 30-second snack defense arcade game. Save the picnic. Roast your friends." />
+    <title>Snack Snatcher — protect the picnic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="game.css" />
+    <script src="game.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="topline">
+        <a class="wordmark" href="#top" aria-label="Snack Snatcher home"><span class="logo-sun">✳</span> SNACK SNATCHER</a>
+        <div class="top-actions"><span class="daily-badge"><span class="live-dot"></span> DAILY PICNIC</span><button id="sound-toggle" class="sound-button" aria-label="Toggle sound" title="Toggle sound">♫ <span>ON</span></button></div>
+      </header>
+
+      <section class="hero" id="top">
+        <div class="hero-copy"><p class="kicker">A TINY ARCADE GAME FOR YOUR VERY IMPORTANT LUNCH</p><h1>THE SNACKS<br /><span>ARE UNDER</span><br />ATTACK<span class="bang">!</span></h1><p class="lede">Shoo the gulls. Save the fries. Defend your honor.</p></div>
+        <div class="hero-sticker" aria-hidden="true"><div class="sticker-inner"><span>30</span><small>SECONDS<br />OF CHAOS</small></div><span class="sticker-star">✦</span></div>
+        <span class="hero-scribble" aria-hidden="true">squawk!</span>
+      </section>
+
+      <section class="game-frame" aria-label="Snack Snatcher game">
+        <div class="hud">
+          <div class="hud-stat score-stat"><span class="hud-label">SNACKS SAVED</span><strong id="score">00</strong></div>
+          <div class="timer-stat"><div class="timer-head"><span class="hud-label">PICNIC TIME</span><strong id="timer">30.0</strong></div><div class="timer-track"><div id="timer-bar" class="timer-fill"></div></div></div>
+          <div class="hud-stat hearts-stat"><span class="hud-label">SNACKS LEFT</span><strong id="hearts" aria-label="3 snacks left">♥ ♥ ♥</strong></div>
+        </div>
+
+        <div class="stage-wrap">
+          <canvas id="game-canvas" aria-label="Game area. Tap a seagull before it steals the picnic snack." tabindex="0"></canvas>
+          <div class="screen-cover" id="screen-cover">
+            <div class="cover-content" id="cover-content"></div>
+          </div>
+          <div class="float-label" id="float-label" aria-live="polite"></div>
+          <div class="stage-caption"><span><kbd>CLICK</kbd> / <kbd>TAP</kbd> A GULL TO SHOO IT</span><span class="caption-right">KEEP YOUR EYES ON THE FRIES <b>↗</b></span></div>
+        </div>
+
+        <div class="game-bottom"><div class="best-block"><span>PERSONAL BEST</span><strong id="best-score">0</strong><small>today’s run: <b id="daily-code">000000</b></small></div><div class="challenge-note"><span class="note-asterisk">✳</span><span id="challenge-copy">Same gulls for everyone today. Skill issue if you lose.</span></div><button class="share-small" id="share-button">↗ <span>CHALLENGE A FRIEND</span></button></div>
+      </section>
+
+      <section class="how-row">
+        <article class="how-card"><span class="how-num">01</span><div><h2>Tap the troublemakers</h2><p>One tap sends a gull packing. The closer it gets to your fries, the faster it moves.</p></div><span class="how-emoji">👆</span></article>
+        <article class="how-card"><span class="how-num">02</span><div><h2>Grab golden snacks</h2><p>Bonus crumbs appear in the chaos. Tap one for a big score boost and a brief slow-mo.</p></div><span class="how-emoji">🍟</span></article>
+        <article class="how-card"><span class="how-num">03</span><div><h2>Keep three snacks safe</h2><p>Every gull that lands steals a heart. Lose all three and the picnic is officially ruined.</p></div><span class="how-emoji">♥</span></article>
+      </section>
+
+      <footer class="footer-line"><span>BUILT FOR LUNCH BREAKS AND GROUP CHATS</span><span>NO GULLS. NO GLORY. <b>✳</b></span></footer>
+    </main>
+  </body>
+</html>
